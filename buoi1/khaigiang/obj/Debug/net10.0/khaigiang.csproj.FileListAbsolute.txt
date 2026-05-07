@@ -1,0 +1,14 @@
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\bin\Debug\net10.0\khaigiang.exe
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\bin\Debug\net10.0\khaigiang.deps.json
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\bin\Debug\net10.0\khaigiang.runtimeconfig.json
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\bin\Debug\net10.0\khaigiang.dll
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\bin\Debug\net10.0\khaigiang.pdb
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.AssemblyInfo.cs
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.dll
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\refint\khaigiang.dll
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.pdb
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\khaigiang.genruntimeconfig.cache
+C:\Users\PC\Downloads\DotNet07\buoi1\khaigiang\obj\Debug\net10.0\ref\khaigiang.dll

@@ -1,0 +1,14 @@
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\bin\Debug\net10.0\baitapbuoi1.exe
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\bin\Debug\net10.0\baitapbuoi1.deps.json
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\bin\Debug\net10.0\baitapbuoi1.runtimeconfig.json
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\bin\Debug\net10.0\baitapbuoi1.dll
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\bin\Debug\net10.0\baitapbuoi1.pdb
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.AssemblyInfo.cs
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.dll
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\refint\baitapbuoi1.dll
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.pdb
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\baitapbuoi1.genruntimeconfig.cache
+C:\Users\PC\Downloads\DotNet07\baitapbuoi1\baitapbuoi1\obj\Debug\net10.0\ref\baitapbuoi1.dll
